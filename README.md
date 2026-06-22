@@ -19,42 +19,35 @@ Most AI tools were designed for left-to-right languages. When you paste or gener
 - Broken punctuation and bullet alignment
 - Extra manual work just to "fix" the output before sharing
 
-**Claude RTL Fixer** removes that friction — it automatically detects and corrects RTL issues in-place, so you can focus on content instead of fighting the editor.
+**Claude RTL Fixer** removes that friction. It automatically detects and corrects RTL issues in-place, so you can focus on content instead of fighting the editor.
 
 ---
 
 ## Highlights
 
-- **One-click RTL fix** — Toggle once and keep writing. No more copy → flip → paste.
-- **Safe by design** — Applies fixes only where needed, preserving Markdown, code blocks, and punctuation.
-- **AI-tool aware** — Optimized for Claude's UI, with a clean path to support other web-based AI tools.
-- **Zero-config** — No external services, API keys, or accounts required.
-- **Reusable core** — RTL logic lives in a standalone module that can be dropped into any project.
+- **One-click RTL fix.** Toggle once and keep writing. No more copy → flip → paste.
+- **Safe by design.** Applies fixes only where needed, preserving Markdown, code blocks, and punctuation.
+- **AI-tool aware.** Optimized for Claude's UI, with a clean path to support other web-based AI tools.
+- **Zero-config.** No external services, API keys, or accounts required.
+- **Reusable core.** RTL logic lives in a standalone module that can be dropped into any project.
 
 ---
 
 ## Demo
 
-| Input | Without RTL Fixer | With RTL Fixer |
-|-------|-------------------|----------------|
-| `שלום עולם` | Characters reversed — unreadable | Correct RTL rendering ✓ |
-| `Hello שלום World` | Mixed direction breaks layout | Proper bidirectional text ✓ |
-| `- פריט ראשון` | Bullet drifts to the wrong side | Bullet aligns right ✓ |
-| Code block inside Hebrew prose | Code direction flips | Code preserved as LTR ✓ |
-
-> 🎬 Full demo GIF coming soon — to be added before the Chrome Web Store release.
+![Before and after Claude RTL Fixer](assets/demo.png)
 
 ---
 
 ## Quick start
 
-> **Prerequisites:** Any modern Chromium-based browser — Chrome, Edge, Brave, etc.
+> **Prerequisites:** Any modern Chromium-based browser (Chrome, Edge, Brave, etc.).
 
 ### 1. Install
 
-**Option A — Browser extension** *(coming soon on the Chrome Web Store)*
+**Option A: Browser extension** *(coming soon on the Chrome Web Store)*
 
-**Option B — Manual / developer install**
+**Option B: Manual / developer install**
 
 ```bash
 git clone https://github.com/Avielzi/claude-rtl-fixer.git
@@ -71,7 +64,7 @@ Then load as an unpacked extension:
 
 1. Open [Claude](https://claude.ai) in your browser.
 2. Click the extension icon and switch **Claude RTL Fixer** on.
-3. Type or paste Hebrew/Arabic text — it renders correctly from that point on.
+3. Type or paste Hebrew/Arabic text. It renders correctly from that point on.
 
 ---
 
@@ -82,7 +75,7 @@ Claude RTL Fixer is a small, composable browser extension built in three clean l
 | Layer | Responsibility |
 |-------|----------------|
 | **Content script** | Injected into Claude's page; observes text containers and input events |
-| **RTL engine** | Pure TypeScript — detects, normalizes, and fixes directionality per segment |
+| **RTL engine** | Pure TypeScript: detects, normalizes, and fixes directionality per segment |
 | **UI layer** | Lightweight enable/disable toggle with status indicator |
 | **Config** | JSON-based per-site settings for future integrations |
 
@@ -99,7 +92,7 @@ This separation makes it easy to:
 |---|---|
 | Language | TypeScript |
 | Runtime | Browser extension (Manifest V3) |
-| UI | HTML / CSS / TypeScript — no heavy framework |
+| UI | HTML / CSS / TypeScript, no heavy framework |
 | Tooling | ESLint · Prettier · pnpm |
 | Tests | Unit tests covering RTL edge cases |
 
@@ -107,7 +100,7 @@ This separation makes it easy to:
 
 ## About
 
-The idea came from daily frustration — working with Claude in Hebrew and spending more time cleaning up the output than actually using it. This tool removes that step.
+The idea came from daily frustration: working with Claude in Hebrew and spending more time cleaning up the output than actually using it. This tool removes that step.
 
 Built by **[Aviel Zissu](https://github.com/Avielzi)**.
 
@@ -129,7 +122,7 @@ Contributions, bug reports, and feature ideas are welcome.
 
 1. Fork the repo
 2. Create a feature branch
-3. Open a pull request — include a clear description and screenshots where relevant
+3. Open a pull request. Include a clear description and screenshots where relevant
 
 For larger changes, open an issue first to align on direction and design.
 
@@ -137,4 +130,4 @@ For larger changes, open an issue first to align on direction and design.
 
 ## License
 
-MIT — see [`LICENSE`](./LICENSE) for details.
+MIT. See [`LICENSE`](./LICENSE) for details.
