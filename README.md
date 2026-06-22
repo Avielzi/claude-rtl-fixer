@@ -105,31 +105,11 @@ This separation makes it easy to:
 
 ---
 
-## Professional impact
-
-Even as a focused utility, this project demonstrates:
-
-- **Problem discovery** — Identifying a real productivity gap for RTL users of AI tools
-- **Product thinking** — Turning a recurring annoyance into a frictionless one-click solution
-- **System design** — Clean separation between UI, content script, and core logic
-- **Developer experience** — Fast to install, zero configuration, reliable across Claude UI updates
-
-For teams that work in Hebrew/Arabic or serve RTL customers, this tool can:
-
-- Reduce copy-editing time for AI-generated content
-- Improve internal UX for support, content, and marketing teams
-- Serve as a template for further AI-adjacent productivity tooling
-
----
-
 ## About
 
-Designed and built end-to-end by **[Aviel Zissu](https://github.com/Avielzi)**:
+The idea came from daily frustration — working with Claude in Hebrew and spending more time cleaning up the output than actually using it. This tool removes that step.
 
-- Requirements, UX, and product decisions
-- Extension architecture and RTL engine design
-- Implementation, testing, and packaging
-- Documentation and release automation
+Built by **[Aviel Zissu](https://github.com/Avielzi)**.
 
 ---
 
