@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude RTL Chat Fixer</title>
+  <style>
+    :root {
+      --accent: #d97757;
+      --bg: #faf9f7;
+      --card: rgba(255, 255, 255, 0.72);
+      --border: rgba(0, 0, 0, 0.08);
+      --text: #1f1d1a;
+      --muted: #6b665e;
+      --track: #d9d4cc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1f1d1a;
+        --card: rgba(45, 42, 38, 0.72);
+        --border: rgba(255, 255, 255, 0.10);
+        --text: #f3efe9;
+        --muted: #a8a299;
+        --track: #4a463f;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      width: 300px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .wrap { padding: 16px; }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .logo {
+      width: 30px; height: 30px;
+      flex: 0 0 auto;
+      border-radius: 8px;
+      background: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 16px;
+    }
+    .brand-title { font-size: 14px; font-weight: 600; line-height: 1.2; }
+
+    /* segmented language switch */
+    .seg {
+      margin-inline-start: auto;
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 5px 9px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .seg button.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .card {
+      background: var(--card);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .row-text { display: flex; align-items: center; gap: 8px; }
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--track);
+      flex: 0 0 auto;
+    }
+    .dot.on { background: var(--accent); }
+    .status { font-size: 13px; font-weight: 500; }
+
+    /* toggle switch */
+    .switch { position: relative; width: 44px; height: 24px; flex: 0 0 auto; }
+    .switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute; inset: 0;
+      background: var(--track);
+      border-radius: 999px;
+      transition: background 0.2s ease;
+    }
+    .knob {
+      position: absolute;
+      top: 3px;
+      inset-inline-start: 3px;
+      width: 18px; height: 18px;
+      border-radius: 50%;
+      background: #fff;
+      transition: transform 0.2s ease;
+    }
+    .switch input:checked + .slider { background: var(--accent); }
+    .switch input:checked + .slider .knob { transform: translateX(20px); }
+    /* in RTL the knob must travel the other way */
+    html[dir="rtl"] .switch input:checked + .slider .knob { transform: translateX(-20px); }
+
+    .hint {
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">‏ع/א</div>
+      <div class="brand-title" id="brandTitle">Claude RTL Fixer</div>
+      <div class="seg">
+        <button id="langHe">עב</button>
+        <button id="langEn">EN</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <div class="row-text">
+          <span class="dot" id="dot"></span>
+          <span class="status" id="status"></span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle">
+          <span class="slider"><span class="knob"></span></span>
+        </label>
+      </div>
+      <div class="hint" id="hint"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

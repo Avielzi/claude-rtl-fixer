@@ -1,0 +1,33 @@
+/* Claude RTL Chat Fixer - rtl.css
+ * Everything is gated under html[data-claude-rtl-enabled] so toggling off is
+ * instant, with no DOM scan. Never write a selector that touches html/body/layout.
+ */
+
+html[data-claude-rtl-enabled] [data-claude-rtl="rtl"] {
+  direction: rtl !important;
+  text-align: right !important;
+  unicode-bidi: plaintext !important;
+}
+
+html[data-claude-rtl-enabled] [data-claude-rtl="ltr"] {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}
+
+/* Code blocks. CRITICAL: the selector must include the descendants too
+ * ([data-claude-rtl="code"] *). unicode-bidi does NOT inherit, and the syntax
+ * highlighter wraps each line in its own element that inherits direction:ltr;
+ * without the descendant rule those inner lines stay LTR.
+ * No text-align here — keeps the code's natural alignment. */
+html[data-claude-rtl-enabled] [data-claude-rtl="code"],
+html[data-claude-rtl-enabled] [data-claude-rtl="code"] * {
+  unicode-bidi: plaintext !important;
+}
+
+/* Table. The flip relies on direction:rtl. On the <table> element itself use
+ * isolate (NOT plaintext) so the flip stays stable and isn't recomputed from
+ * the mixed content. */
+html[data-claude-rtl-enabled] table[data-claude-rtl="rtl"] {
+  unicode-bidi: isolate !important;
+}
