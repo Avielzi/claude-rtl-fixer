@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "generator": ".claude/repo-map/repo_map.py",
+ "nodes": [
+  {
+   "id": ".claude/settings.json",
+   "folder": ".claude",
+   "kind": "config",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": ".gitattributes",
+   "folder": ".",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "README.md",
+   "folder": ".",
+   "kind": "doc",
+   "status": "",
+   "name": "",
+   "title": "Claude RTL Chat Fixer",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "README_HE.md",
+   "folder": ".",
+   "kind": "doc",
+   "status": "",
+   "name": "",
+   "title": "Claude RTL Chat Fixer",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "assets/demo.png",
+   "folder": "assets",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/icons/icon128.png",
+   "folder": "claude-rtl-fixer/icons",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/icons/icon16.png",
+   "folder": "claude-rtl-fixer/icons",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/icons/icon32.png",
+   "folder": "claude-rtl-fixer/icons",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/icons/icon48.png",
+   "folder": "claude-rtl-fixer/icons",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/manifest.json",
+   "folder": "claude-rtl-fixer",
+   "kind": "config",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/popup/popup.html",
+   "folder": "claude-rtl-fixer/popup",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/popup/popup.js",
+   "folder": "claude-rtl-fixer/popup",
+   "kind": "code",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/src/adapters.js",
+   "folder": "claude-rtl-fixer/src",
+   "kind": "code",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/src/content.js",
+   "folder": "claude-rtl-fixer/src",
+   "kind": "code",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  },
+  {
+   "id": "claude-rtl-fixer/src/rtl.css",
+   "folder": "claude-rtl-fixer/src",
+   "kind": "asset",
+   "status": "",
+   "name": "",
+   "title": "",
+   "description": "",
+   "last_verified": ""
+  }
+ ],
+ "edges": [
+  {
+   "source": "README.md",
+   "target": "assets/demo.png",
+   "kind": "link"
+  },
+  {
+   "source": "README_HE.md",
+   "target": "assets/demo.png",
+   "kind": "link"
+  }
+ ],
+ "broken_refs": [
+  {
+   "source": "README.md",
+   "ref": "./LICENSE"
+  },
+  {
+   "source": "README_HE.md",
+   "ref": "./LICENSE"
+  }
+ ]
+}
